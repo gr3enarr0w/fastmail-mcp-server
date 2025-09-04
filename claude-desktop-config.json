@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "fastmail-server": {
+      "command": "/Users/ceverson/Development/email_organization/core/mcp-simple-bridge.sh",
+      "args": [],
+      "env": {}
+    }
+  }
+}
