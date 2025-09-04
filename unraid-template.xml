@@ -1,19 +1,19 @@
 <?xml version="1.0"?>
 <Container version="2">
   <Name>FastMail-MCP-Server</Name>
-  <Repository>fastmail-mcp-server:latest</Repository>
+  <Repository>gr3enarr0w/fastmail-mcp-server:latest</Repository>
   <Registry>https://hub.docker.com/</Registry>
   <Network>bridge</Network>
   <MyIP/>
   <Shell>sh</Shell>
   <Privileged>false</Privileged>
-  <Support>https://github.com/yourusername/fastmail-mcp-server</Support>
-  <Project>https://github.com/yourusername/fastmail-mcp-server</Project>
+  <Support>https://github.com/gr3enarr0w/fastmail-mcp-server</Support>
+  <Project>https://github.com/gr3enarr0w/fastmail-mcp-server</Project>
   <Overview>FastMail MCP (Model Context Protocol) Server for advanced email management, organization, and automation. Provides AI-powered email handling, contact management, calendar integration, and intelligent inbox organization.</Overview>
   <Category>Productivity:</Category>
   <WebUI/>
-  <TemplateURL>https://raw.githubusercontent.com/yourusername/fastmail-mcp-server/main/unraid-template.xml</TemplateURL>
-  <Icon>https://raw.githubusercontent.com/yourusername/fastmail-mcp-server/main/icon.png</Icon>
+  <TemplateURL>https://raw.githubusercontent.com/gr3enarr0w/fastmail-mcp-server/main/unraid-template.xml</TemplateURL>
+  <Icon>https://raw.githubusercontent.com/gr3enarr0w/fastmail-mcp-server/main/icon.svg</Icon>
   <ExtraParams>--read-only --tmpfs /tmp --tmpfs /var/tmp --security-opt no-new-privileges:true</ExtraParams>
   <PostArgs/>
   <CPUset/>
